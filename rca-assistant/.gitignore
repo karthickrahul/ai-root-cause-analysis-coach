@@ -1,0 +1,17 @@
+# Environment variables (contains your real API key — never commit this)
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated reports (these are user-generated output, not source code)
+exports/*.pdf
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
